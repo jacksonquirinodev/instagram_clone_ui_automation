@@ -45,9 +45,13 @@ Automação visual baseada em reconhecimento de imagem
 instagram_clone_ui_automation/
 │
 ├── app.py
+
 ├── like.png
+
 ├── requirements.txt
+
 ├── .gitignore
+
 └── README.md
 📦 Instalação e execução
 1️⃣ Clone o repositório
