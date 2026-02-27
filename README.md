@@ -43,7 +43,7 @@ Automação visual baseada em reconhecimento de imagem
 
 📂 Estrutura do projeto
 instagram_clone_ui_automation/
-│
+
 ├── app.py
 
 ├── like.png
@@ -55,7 +55,9 @@ instagram_clone_ui_automation/
 └── README.md
 📦 Instalação e execução
 1️⃣ Clone o repositório
+
 git clone https://github.com/seu-usuario/instagram_clone_ui_automation.git
+
 2️⃣ Crie e ative um ambiente virtual
 
 Windows:
@@ -66,13 +68,21 @@ venv\Scripts\activate
 Linux / Mac:
 
 python3 -m venv venv
+
 source venv/bin/activate
+
 3️⃣ Instale as dependências
+
 pip install -r requirements.txt
+
 4️⃣ Instale os navegadores do Playwright
+
 playwright install
+
 5️⃣ Execute o projeto
+
 python app.py
+
 🎯 Objetivo do projeto
 
 Este projeto foi desenvolvido para praticar:
