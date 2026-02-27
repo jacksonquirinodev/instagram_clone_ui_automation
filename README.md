@@ -1,4 +1,5 @@
 🚀 Instagram Clone UI Automation
+
 📌 Sobre o projeto
 
 Este projeto consiste em uma automação híbrida de navegador e interface gráfica desenvolvida em Python.
@@ -9,37 +10,37 @@ A aplicação realiza login, curte e comenta automaticamente em uma página clon
 
 🛠️ Tecnologias utilizadas
 
-Python 3.x
+-Python 3.x
 
-Playwright (controle do navegador)
+-Playwright (controle do navegador)
 
-PyAutoGUI (interação com teclado e mouse)
+-PyAutoGUI (interação com teclado e mouse)
 
-Pyperclip (manipulação da área de transferência)
+-Pyperclip (manipulação da área de transferência)
 
 ⚙️ Como funciona
 
 A automação executa os seguintes passos:
 
-Solicita usuário e senha via prompt.
+-Solicita usuário e senha via prompt.
 
-Abre o navegador com Playwright.
+-Abre o navegador com Playwright.
 
-Acessa a página clone do Instagram.
+-Acessa a página clone do Instagram.
 
-Realiza login simulando ações de teclado.
+-Realiza login simulando ações de teclado.
 
-Localiza o botão de curtir via reconhecimento de imagem (like.png).
+-Localiza o botão de curtir via reconhecimento de imagem (like.png).
 
-Realiza a curtida.
+-Realiza a curtida.
 
-Insere automaticamente um comentário na postagem.
+-Insere automaticamente um comentário na postagem.
 
-O projeto utiliza uma abordagem híbrida:
+-O projeto utiliza uma abordagem híbrida:
 
-Automação de navegador (DOM + viewport)
+-Automação de navegador (DOM + viewport)
 
-Automação visual baseada em reconhecimento de imagem
+-Automação visual baseada em reconhecimento de imagem
 
 📂 Estrutura do projeto
 instagram_clone_ui_automation/
@@ -53,7 +54,9 @@ instagram_clone_ui_automation/
 ├── .gitignore
 
 └── README.md
+
 📦 Instalação e execução
+
 1️⃣ Clone o repositório
 
 git clone https://github.com/seu-usuario/instagram_clone_ui_automation.git
@@ -87,22 +90,22 @@ python app.py
 
 Este projeto foi desenvolvido para praticar:
 
-Automação de interface gráfica (UI Automation)
+-Automação de interface gráfica (UI Automation)
 
-Simulação de interações humanas (mouse e teclado)
+-Simulação de interações humanas (mouse e teclado)
 
-Integração entre automação visual e automação de navegador
+-Integração entre automação visual e automação de navegador
 
-Controle programático de aplicações web
+-Controle programático de aplicações web
 
 🧠 Conceitos aplicados
 
-Manipulação de viewport
+-Manipulação de viewport
 
-Reconhecimento de imagem em tela
+-Reconhecimento de imagem em tela
 
-Simulação de atalhos de teclado
+-Simulação de atalhos de teclado
 
-Estratégias de automação híbrida
+-Estratégias de automação híbrida
 
-Controle de fluxo com delays estratégicos
+-Controle de fluxo com delays estratégicos
